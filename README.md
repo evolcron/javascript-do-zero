@@ -15,13 +15,17 @@ Não é necessário ter experiência prévia com JavaScript.
 | Aula | Conteúdo | Arquivos |
 | --- | --- | --- |
 | 01 | Aprenda os Fundamentos | [Acessar arquivos](./aula-01) |
+| 02 | Variáveis e Constantes (let, const e var) | [Acessar arquivos](./aula-02) |
 
 ## Organização do repositório
 
-Cada aula possui sua própria pasta, organizada em:
+Cada aula possui sua própria pasta, que pode conter:
 
 - **arquivos-iniciais:** materiais necessários para acompanhar a aula.
 - **projeto-final:** código desenvolvido durante a aula.
+- **README.md:** instruções específicas, exemplos e exercícios complementares.
+
+Algumas aulas reutilizam os arquivos de aulas anteriores. Consulte as instruções disponíveis na pasta correspondente.
 
 ## Ferramentas utilizadas
 
@@ -31,11 +35,14 @@ Cada aula possui sua própria pasta, organizada em:
 
 ## Como acompanhar as aulas
 
-1. Baixe ou clone este repositório.
+1. Clique em **Code → Download ZIP** ou clone este repositório.
 2. Acesse a pasta da aula correspondente.
-3. Abra os arquivos iniciais no Visual Studio Code.
-4. Acompanhe o vídeo e pratique os conceitos apresentados.
-5. Realize os exercícios e desafios propostos.
+3. Consulte o README da aula para identificar os arquivos necessários.
+4. Abra o projeto no Visual Studio Code.
+5. Acompanhe o vídeo e pratique os conceitos apresentados.
+6. Realize os exercícios e desafios propostos.
+
+Não é necessário possuir uma conta no GitHub para baixar os materiais.
 
 ## Sobre a Evolcron
 
